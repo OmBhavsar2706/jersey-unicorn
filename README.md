@@ -1,20 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Jersey Unicorn
 
-# Run and deploy your AI Studio app
+A modern e-commerce platform for sports jerseys, built to deliver a seamless shopping experience through secure payments, AI-powered assistance, and automated shipping integration.
 
-This contains everything you need to run your app locally.
+## Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/f2809a7f-0532-4842-a146-4ab39cf8afb0
+Website: https://www.jerseyunicorn.com/
 
-## Run Locally
+## Project Overview
 
-**Prerequisites:**  Node.js
+Jersey Unicorn is a full-stack e-commerce application designed for customers to browse, search, and purchase sports jerseys online. The platform focuses on performance, usability, and scalability while integrating modern payment and logistics solutions.
+
+## Features
+
+* Responsive and modern user interface
+* Product catalog with search and filtering
+* Product detail pages
+* Shopping cart functionality
+* Secure checkout process
+* Razorpay payment gateway integration
+* AI-powered shopping assistant
+* Shiprocket shipping integration
+* Mobile-friendly design
+* Optimized performance and user experience
+
+## Technology Stack
+
+### Frontend
+
+* React.js
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* REST APIs
+
+### Integrations
+
+* Razorpay
+* Shiprocket
+* Google Gemini AI
+
+## Key Contributions
+
+* Developed a complete e-commerce platform from concept to deployment.
+* Implemented secure online payments using Razorpay.
+* Integrated Shiprocket APIs for order fulfillment and shipment tracking.
+* Built an AI assistant to improve product discovery and customer engagement.
+* Designed a responsive interface optimized for desktop, tablet, and mobile devices.
+* Structured the application for scalability and maintainability.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Author
+
+Om Bhavsar
+
+GitHub: https://github.com/OmBhavsar2706
+
+LinkedIn: https://www.linkedin.com/in/ombhavsar2706/
